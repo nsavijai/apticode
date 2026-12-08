@@ -1,0 +1,13 @@
+name = "apticode-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# Set this to deployed Pages/Firebase Hosting origins before deployment (comma-separated).
+[vars]
+FIREBASE_PROJECT_ID = "ai-aptitude-platform-7413c"
+ALLOWED_ORIGIN = "http://127.0.0.1:5173"
+
+# Secrets: FIREBASE_CLIENT_EMAIL, FIREBASE_PRIVATE_KEY
+# Optional AI: AI_API_URL, AI_API_KEY (or bind Workers AI as AI).
+# Optional isolated code runner: CODE_EXECUTOR_URL, CODE_EXECUTOR_KEY.
+# Optional rate limiting: create a KV namespace and bind it as RATE_LIMIT.

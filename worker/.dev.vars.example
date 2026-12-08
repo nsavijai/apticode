@@ -1,0 +1,9 @@
+FIREBASE_CLIENT_EMAIL=firebase-adminsdk-xxxxx@ai-aptitude-platform-7413c.iam.gserviceaccount.com
+FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n"
+ALLOWED_ORIGIN=http://127.0.0.1:5173
+# Optional AI provider endpoint and secret. Without these, AI endpoints return 503 configuration errors.
+AI_API_URL=
+AI_API_KEY=
+# Optional isolated execution service. Apticode never executes untrusted code in the browser or Worker.
+CODE_EXECUTOR_URL=
+CODE_EXECUTOR_KEY=

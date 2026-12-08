@@ -1,0 +1,7 @@
+{
+  "name": "apticode-worker",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy", "test": "vitest run" },
+  "devDependencies": { "@cloudflare/workers-types": "latest", "typescript": "latest", "vitest": "latest", "wrangler": "latest" }
+}
