@@ -170,7 +170,3 @@ firestore.indexes.json   Firestore query indexes
 ## Contributing
 
 Contributions are welcome. Keep changes typed, responsive, accessible and compatible with the Worker security boundary. Never commit secrets, `.env` files or service-account JSON keys.
-
-## License
-
-No license has been selected yet. Add one before distributing the project or accepting third-party contributions.
